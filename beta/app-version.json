@@ -1,0 +1,7 @@
+{
+  "version": "1.0.2",
+  "public": true,
+  "game": "https://rbc27.pages.dev/",
+  "download": "https://github.com/TheFloridaMan7/rbc27-releases/releases/latest",
+  "notes": "Fix Android private-storage download permission errors; preserve saves and verified updates."
+}
