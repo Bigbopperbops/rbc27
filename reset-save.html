@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reset saves — TFM's Retro Bowl Ultimate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  html,body{margin:0;min-height:100%;background:#392751;color:#fff;font:600 16px system-ui,sans-serif}
+  main{min-height:100vh;display:grid;place-content:center;text-align:center;padding:16px;box-sizing:border-box;gap:12px}
+  button{font:inherit;padding:10px 20px;cursor:pointer}
+  a{color:#a4d4ff}
+  #status{margin:0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Reset saves</h1>
+  <p id="status">Clearing saves…</p>
+  <p><button type="button" id="go" hidden onclick="location.replace('/')">Start the game</button></p>
+  <p><a href="/">Back to game</a></p>
+</main>
+<script>
+(function () {
+  var status = document.getElementById("status");
+  var go = document.getElementById("go");
+  function finish(blocked) {
+    try { localStorage.clear(); sessionStorage.clear(); } catch (e) {}
+    if (blocked) {
+      status.textContent = "A game tab still holds the save database open. Close every other tab of this site, then reload this page.";
+    } else {
+      status.textContent = "Saves cleared. Reloaded data starts a new game.";
+    }
+    go.hidden = false;
+  }
+  if (!window.indexedDB) {
+    finish(false);
+    return;
+  }
+  var req = indexedDB.deleteDatabase("RBC27_DynastySaves");
+  req.onsuccess = function () { finish(false); };
+  req.onerror = function () { finish(false); };
+  req.onblocked = function () { finish(true); };
+})();
+</script>
+</body>
+</html>

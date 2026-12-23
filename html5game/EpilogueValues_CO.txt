@@ -4729,7 +4729,7 @@ epilogue_job	87	florist
 epilogue_job	88	foley artist
 epilogue_job	89	football coach
 epilogue_job	90	freelance filmmaker
-epilogue_job	91	fundraiser
+epilogue_job	91	sports agent
 epilogue_job	92	games designer
 epilogue_job	93	garden designer
 epilogue_job	94	glass blower

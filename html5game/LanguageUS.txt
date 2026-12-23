@@ -836,7 +836,7 @@ msg_ChooseFace	Choose your own profile image!
 ui_Uniforms	Uniforms
 btn_Uniforms	Change#Uniforms
 msg_TickerTwitter	TFM's RBC 27: Created, coded and designed by TFM - Fields: TFM, Oscar, Binzers, Thomas Edward Brady Jr., vubbz, kluke, vonnodunno, weisharrk, lsuontop, mmkey0 - Scorebugs: TFM and JJ - Trophies: NikeMcSike - Logos: Thomas Edward Brady Jr. and Oscar - Original game: New Star Games
-msg_TickerReddit	Enjoying TFM's RBC 27? Support development with an optional donation at ko-fi.com/thefloridamancustoms - Thank you!
+msg_TickerReddit	Find game controls and tips in Extras under How to Play.
 msg_NextGame	Next game: $teamname1 at $teamname2
 ui_VisitKong	Visit Kongregate.com
 ui_min1	1 Min
@@ -906,7 +906,7 @@ msg_CopyUniforms	Copy the team names and uniform colors from slot $num?
 msg_ExhibitionUseStarPlayers	Do you want to use Star Players in this Exhibition Game?
 msg_ExhibitionCopyUniforms	Copy the teams from slot $num?
 msg_ExhibitionCantCopyUniforms	You can use your Star Players and your customized team data in Exhibition if you have purchased the Unlimited Version. You can do this by loading a career and going to the store.
-msg_UnlimitedFeatures	Upgrade to the unlimited version now!##* Get 25 coaching credits *#* Edit team names and uniforms *#* Edit player names *#* Snow and rain weather effects *#* Kickoff Returns *#* Support development! *
+msg_UnlimitedFeatures	Upgrade to the unlimited version now!##* Get 25 coaching credits *#* Edit team names and uniforms *#* Edit player names *#* Snow and rain weather effects *#* Kickoff Returns *
 ui_Upgrade	Upgrade
 ui_Difficulty	Difficulty
 ui_Difficulty0	Dynamic

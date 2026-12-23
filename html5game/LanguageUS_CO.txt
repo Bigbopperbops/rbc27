@@ -23,8 +23,8 @@ ui_Year_Short	Yr
 
 msg_CollegeProDraftRC_NoSpace	The pro draft is over for the players leaving your team.
 
-msg_NewSeasonCollege	A new season begins!##On top of any donations from your graduating players you have received a further $$num,000 from the annual alumni endowments to help you recruit new star players with this year's freshman class.
-msg_NewSeasonCollege_NoSpace	A new season begins!##On top of any donations from your graduating players you have received a further $$num,000 from the annual alumni endowments to help you recruit new star players with this year's freshman class.
+msg_NewSeasonCollege	A new season begins!##The school has added $$num,000 to your recruiting budget for this year's freshman class.
+msg_NewSeasonCollege_NoSpace	A new season begins!##The school has added $$num,000 to your recruiting budget for this year's freshman class.
 msg_NewSeasonCollege_Zero	A new season begins!
 
 msg_MeetingGPANotNeeded	The academic tutor believes that $playername is already attaining the highest possible GPA he can achieve.
@@ -62,16 +62,16 @@ dilemma_ByeWeek7	It's your bye week. Do you want to arrange some additional acad
 dilemma_ByeWeek8	It's your bye week. Do you want to arrange some additional academic tutoring for the team or do you want to arrange a round of media interviews for them?-choice_FocusGPA-choice_FocusMedia
 dilemma_ByeWeek9	It's your bye week. Do you want to give your team time to study or do you want to them to put on a showcase to impress the athletic director?-choice_FocusGPA-choice_FocusOwner
 dilemma_ByeWeek10	It's your bye week. Do you want to arrange some additional academic tutoring for the team or some additional professional training for your coaches?-choice_FocusGPA-choice_FocusCoaches
-dilemma_ByeWeek11	It's your bye week. Do you want to attend a boosters' fundraiser to pay for more recruiting this week, or focus on getting the team ready for the next game?-choice_FocusRC-choice_FocusTeam
-dilemma_ByeWeek12	It's your bye week. Do you want to attend a boosters' fundraiser to pay for more recruiting this week, or arrange some interviews with the media?-choice_FocusRC-choice_FocusMedia
-dilemma_ByeWeek13	It's your bye week. Do you want to attend a boosters' fundraiser to pay for more recruiting this week, or work on this year's finances with the athletic director?-choice_FocusRC-choice_FocusOwner
-dilemma_ByeWeek14	It's your bye week. Do you want to attend a boosters' fundraiser to pay for more recruiting this week, or do some work with your coaching staff?-choice_FocusRC-choice_FocusCoaches
-dilemma_ByeWeek15	It's your bye week. Do you want the team to meet alumni at a fundraiser that pays for more recruiting this week, or to focus on their academic study?-choice_FocusRC-choice_FocusGPA
+dilemma_ByeWeek11	It's your bye week. Do you want to plan extra recruiting visits, or focus on getting the team ready for the next game?-choice_FocusRC-choice_FocusTeam
+dilemma_ByeWeek12	It's your bye week. Do you want to plan extra recruiting visits, or arrange some interviews with the media?-choice_FocusRC-choice_FocusMedia
+dilemma_ByeWeek13	It's your bye week. Do you want to plan extra recruiting visits, or work on this year's finances with the athletic director?-choice_FocusRC-choice_FocusOwner
+dilemma_ByeWeek14	It's your bye week. Do you want to plan extra recruiting visits, or do some work with your coaching staff?-choice_FocusRC-choice_FocusCoaches
+dilemma_ByeWeek15	It's your bye week. Do you want your players to host recruits or focus on their studies?-choice_FocusRC-choice_FocusGPA
 
 choice_FocusRC_bonus	20
 
 choice_FocusGPA	Study#Time
-choice_FocusRC	Raise#Funds
+choice_FocusRC	Host#Visits
 
 
 // Non-player Dilemmas - Meet owner, needs rewrite
@@ -250,7 +250,7 @@ ui_Recruitment_Credits	RECRUITMENT CREDITS
 ui_ScolarshipFund	HOURS
 ui_ScolarshipFund_Full	RECRUITING HOURS
 sla_Thousand	k
-ui_NewDonations	NEW DONATIONS
+ui_NewDonations	NEW FUNDING
 ui_increase	Raise Limit
 ui_wallet	Wallet
 ui_next	Next
@@ -314,7 +314,7 @@ msg_Intro_2_gp_xb	From the Athletics Office you can upgrade facilities and staff
 msg_Intro_4	These are your key players. You don't need to manage the entire roster, just take care of these guys and everyone else will fall into line.##But remember - if you cut a player, or if a player is forced out of the team due to personal issues, you won't be able to recruit a replacement key player until the start of the next season!##Tap on a player to open his profile.
 msg_Intro_4_gp	These are your key players. You don't need to manage the entire roster, just take care of these guys and everyone else will fall into line.##But remember - if you cut a player, or if a player is forced out of the team due to personal issues, you won't be able to recruit a replacement key player until the start of the next season!##Highlight a player and press ¹ to open his profile.
 msg_Intro_4_gp_xb	These are your key players. You don't need to manage the entire roster, just take care of these guys and everyone else will fall into line.##But remember - if you cut a player, or if a player is forced out of the team due to personal issues, you won't be able to recruit a replacement key player until the start of the next season!##Highlight a player and press º to open his profile.
-msg_Intro_5	Here you can view player details and attributes. Keep an eye on condition, morale, and GPA.##Low condition can lead to injury or worse - fumbles!##Poor morale can lead to game penalties and problems off the field. Players with TOXIC morale are dangerous and their actions can damage the team's morale!##You can use your Coaching Credits to fix morale problems in the MEETING area. In extreme circumstances it might be better to CUT a Toxic player but you will miss out on their skills on the field and on Scholarship donations when the player graduates.
+msg_Intro_5	Here you can view player details and attributes. Keep an eye on condition, morale, and GPA.##Low condition can lead to injury or worse - fumbles!##Poor morale can lead to game penalties and problems off the field. Players with TOXIC morale are dangerous and their actions can damage the team's morale!##You can use your Coaching Credits to fix morale problems in the MEETING area. In extreme circumstances it might be better to CUT a Toxic player but you will lose their skills on the field and any recruiting bonus when they graduate.
 msg_RosterLimit	You have reached the roster limit. You will need to cut players before you can recruit new ones.
 news_firstmatchWin	$yourname's first game in charge of $teamname1 ended with a win against $teamname2 - it looks like this new appointment is working out.##The $teamname1 fans will be looking forward to next season now with renewed hope.
 news_firstmatchLoss	$yourname's first game in charge of $teamname1 ended in defeat against $teamname2 and questions still linger over this surprising appointment.##$yourlastname will be left in no doubt about how much work there is to do to turn this team's fortunes around.
@@ -969,7 +969,7 @@ ui_RecordBowlWins	Bowl Wins
 ui_RecordChampWins	Champ Game Wins
 ui_RecordHighestMajor	Highest Rank (FBS)
 ui_RecordHighestMinor	Highest Rank (FCS)
-ui_DonationsReceived	Donations received
+ui_DonationsReceived	Funding received
 ui_ScolarshipsGranted	S'ships Granted
 
 msg_TeamsAdvance	The following teams advance to $LEVEL of the $COMPETITION:

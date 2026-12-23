@@ -1,22 +1,22 @@
 {
   "id": "/",
-  "name": "TFM's RBC 27",
-  "short_name": "TFM's RBC 27",
-  "description": "TFM's RBC 27 college football game",
+  "name": "TFM's Retro Bowl Ultimate",
+  "short_name": "RB Ultimate",
+  "description": "College and NFL football with Coach Mode, Career, Exhibition, and online Head to Head",
   "start_url": "/",
   "scope": "/",
   "display": "fullscreen",
-  "background_color": "#080f1b",
-  "theme_color": "#101725",
+  "background_color": "#392751",
+  "theme_color": "#392751",
   "icons": [
     {
-      "src": "/icons/icon-192.png?v=c05d89a331",
+      "src": "/icons/icon-192.png?v=d15f625f4b",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png?v=c05d89a331",
+      "src": "/icons/icon-512.png?v=d15f625f4b",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
